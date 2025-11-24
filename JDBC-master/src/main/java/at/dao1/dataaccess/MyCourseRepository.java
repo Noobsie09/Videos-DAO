@@ -1,7 +1,7 @@
-package at.dao.dataaccess;
+package at.dao1.dataaccess;
 
-import at.dao.domain.Course;
-import at.dao.domain.CourseType;
+import at.dao1.domain.Course;
+import at.dao1.domain.CourseType;
 
 import java.util.Date;
 import java.util.List;

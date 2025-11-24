@@ -1,15 +1,12 @@
-package at.dao.ui;
+package at.dao1.ui;
 
-import at.dao.dataaccess.DatabaseException;
-import at.dao.dataaccess.MyCourseRepository;
-import at.dao.domain.Course;
-import at.dao.domain.CourseType;
-import at.dao.domain.InvalidValueException;
+import at.dao1.dataaccess.DatabaseException;
+import at.dao1.dataaccess.MyCourseRepository;
+import at.dao1.domain.Course;
+import at.dao1.domain.CourseType;
+import at.dao1.domain.InvalidValueException;
 
-import javax.swing.text.html.Option;
-import javax.xml.crypto.Data;
 import java.sql.Date;
-import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 import java.util.Scanner;
@@ -247,7 +244,7 @@ public class Cli {
     private void showMenue() {
         System.out.println("---------------- KURSMANAGEMENT ----------------");
         System.out.println("(1) - Kurs eingeben \t (2) Alle Kurse anzeigen \t (3) Kursdetails anzeigen");
-        System.out.println("(4) - Kurs eingeben \t (5) Kurs löschen \t (6) Kurssuche");
+        System.out.println("(4) - Kursdetails ändern \t (5) Kurs löschen \t (6) Kurssuche");
         System.out.println("(7) - Laufende Kurse \t (-) --------- \t (-) --------");
         System.out.println("(x) - ENDE");
     }

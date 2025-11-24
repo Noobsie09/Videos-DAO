@@ -1,4 +1,5 @@
-package at.dao.domain;
+
+package at.dao1.domain;
 
 public abstract class BaseEntity {
     private Long id;

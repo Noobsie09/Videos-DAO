@@ -1,8 +1,8 @@
-package at.dao.dataaccess;
+package at.dao1.dataaccess;
 
-import at.dao.domain.Course;
-import at.dao.domain.CourseType;
-import at.dao.util.Assert;
+import at.dao1.domain.Course;
+import at.dao1.domain.CourseType;
+import at.dao1.util.Assert;
 
 import java.sql.*;
 import java.util.ArrayList;
@@ -15,7 +15,7 @@ public class MySqlCourseRepository implements MyCourseRepository {
     private Connection con;
 
     public MySqlCourseRepository() throws SQLException, ClassNotFoundException {
-        this.con = MysqlDatabaseConnection.getConnection("jdbc:mysql://localhost:3306/jdbcdemo", "user", "12345");
+        this.con = MysqlDatabaseConnection.getConnection("jdbc:mysql://localhost:3306/kurssystem", "root", "");
     }
 
     @Override

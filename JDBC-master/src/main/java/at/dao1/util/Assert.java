@@ -1,4 +1,4 @@
-package at.dao.util;
+package at.dao1.util;
 
 public class Assert {
     public static void notNull(Object o) {

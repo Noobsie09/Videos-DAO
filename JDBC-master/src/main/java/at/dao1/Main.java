@@ -1,9 +1,8 @@
-package at.nomajo.dao;
+package at.dao1;
 
-import at.dao.dataaccess.MySqlCourseRepository;
-import at.dao.ui.Cli;
+import at.dao1.dataaccess.MySqlCourseRepository;
+import at.dao1.ui.Cli;
 
-import java.sql.Connection;
 import java.sql.SQLException;
 
 public class Main {

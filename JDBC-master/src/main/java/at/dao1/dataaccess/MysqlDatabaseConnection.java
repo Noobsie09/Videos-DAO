@@ -1,4 +1,4 @@
-package at.dao.dataaccess;
+package at.dao1.dataaccess;
 
 import java.sql.Connection;
 import java.sql.DriverManager;

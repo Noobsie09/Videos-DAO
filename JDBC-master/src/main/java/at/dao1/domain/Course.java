@@ -1,4 +1,4 @@
-package at.dao.domain;
+package at.dao1.domain;
 
 import java.sql.Date;
 
